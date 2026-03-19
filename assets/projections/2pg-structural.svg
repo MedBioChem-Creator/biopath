@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 1200" width="100%">
+  <g transform="translate(0,320)">
+  <line x1="660.0" y1="90.0" x2="660.0" y2="242.0" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+  <line x1="504.0" y1="266.0" x2="656.0" y2="266.0" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+  <line x1="664.0" y1="266.0" x2="816.0" y2="266.0" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+  <line x1="824.0" y1="266.0" x2="976.0" y2="266.0" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+  <line x1="660.0" y1="130.0" x2="660.0" y2="242.0" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+  <line x1="984.0" y1="266.0" x2="1136.0" y2="266.0" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+  <line x1="666.0" y1="290.0" x2="666.0" y2="402.0" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+  <line x1="654.0" y1="290.0" x2="654.0" y2="402.0" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+  <line x1="660.0" y1="290.0" x2="660.0" y2="442.0" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+  <rect x="643.6" y="38.0" width="32.8" height="46.0" fill="white"/>
+  <text font-family="Arial,sans-serif" font-size="40" font-weight="bold" x="647.6" y="80" text-anchor="start" fill="#111">COO⁻</text>
+  <rect x="643.6" y="238.0" width="32.8" height="46.0" fill="white"/>
+  <text font-family="Arial,sans-serif" font-size="40" font-weight="bold" x="660" y="280" text-anchor="middle" fill="#111">C</text>
+  <rect x="614.0" y="284.0" width="28" height="28" fill="white"/>
+  <text font-family="Arial,sans-serif" font-size="24" x="628" y="308" text-anchor="middle" fill="#cc0000">2</text>
+  <rect x="483.6" y="238.0" width="32.8" height="46.0" fill="white"/>
+  <text font-family="Arial,sans-serif" font-size="40" font-weight="bold" x="500" y="280" text-anchor="middle" fill="#111">H</text>
+  <rect x="803.6" y="238.0" width="32.8" height="46.0" fill="white"/>
+  <text font-family="Arial,sans-serif" font-size="40" font-weight="bold" x="820" y="280" text-anchor="middle" fill="#111">O</text>
+  <rect x="963.6" y="238.0" width="32.8" height="46.0" fill="white"/>
+  <text font-family="Arial,sans-serif" font-size="40" font-weight="bold" x="980" y="280" text-anchor="middle" fill="#111">P</text>
+  <rect x="963.6" y="78.0" width="32.8" height="46.0" fill="white"/>
+  <text font-family="Arial,sans-serif" font-size="40" font-weight="bold" x="980" y="120" text-anchor="middle" fill="#111">O</text>
+  <text font-family="Arial,sans-serif" font-size="32" font-weight="bold" x="1002.0" y="104" text-anchor="start" fill="#111">⁻</text>
+  <rect x="1123.6" y="238.0" width="32.8" height="46.0" fill="white"/>
+  <text font-family="Arial,sans-serif" font-size="40" font-weight="bold" x="1140" y="280" text-anchor="middle" fill="#111">O</text>
+  <text font-family="Arial,sans-serif" font-size="32" font-weight="bold" x="1162.0" y="264" text-anchor="start" fill="#111">⁻</text>
+  <rect x="963.6" y="398.0" width="32.8" height="46.0" fill="white"/>
+  <text font-family="Arial,sans-serif" font-size="40" font-weight="bold" x="980" y="440" text-anchor="middle" fill="#111">O</text>
+  <rect x="638.0" y="438.0" width="132.0" height="46.0" fill="white"/>
+  <text font-family="Arial,sans-serif" font-size="40" font-weight="bold" x="642" y="480" text-anchor="start" fill="#111">CH₂OH</text>
+  <rect x="614.0" y="484.0" width="28" height="28" fill="white"/>
+  <text font-family="Arial,sans-serif" font-size="24" x="628" y="508" text-anchor="middle" fill="#cc0000">3</text>
+  </g>
+</svg>

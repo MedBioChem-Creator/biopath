@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 1200" width="100%">
+  <g transform="translate(0,360)">
+  <line x1="657.0" y1="60.8" x2="796.0" y2="-19.2" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+  <line x1="663.0" y1="71.2" x2="802.0" y2="-8.8" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+  <line x1="660.0" y1="66.0" x2="521.0" y2="-14.0" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+  <line x1="660.0" y1="90.0" x2="660.0" y2="242.0" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+  <line x1="664.0" y1="260.0" x2="816.0" y2="260.0" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+  <line x1="664.0" y1="272.0" x2="816.0" y2="272.0" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+  <line x1="660.0" y1="290.0" x2="660.0" y2="442.0" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+  <rect x="643.6" y="38.0" width="32.8" height="46.0" fill="white"/>
+  <text font-family="Arial,sans-serif" font-size="40" font-weight="bold" x="660" y="80" text-anchor="middle" fill="#111">C</text>
+  <rect x="782.6" y="-42.0" width="32.8" height="46.0" fill="white"/>
+  <text font-family="Arial,sans-serif" font-size="40" font-weight="bold" x="799" y="0" text-anchor="middle" fill="#111">O</text>
+  <rect x="504.6" y="-42.0" width="32.8" height="46.0" fill="white"/>
+  <text font-family="Arial,sans-serif" font-size="40" font-weight="bold" x="521" y="0" text-anchor="middle" fill="#111">O</text>
+  <text font-family="Arial,sans-serif" font-size="32" font-weight="bold" x="543.0" y="-16" text-anchor="start" fill="#111">⁻</text>
+  <rect x="643.6" y="238.0" width="32.8" height="46.0" fill="white"/>
+  <text font-family="Arial,sans-serif" font-size="40" font-weight="bold" x="660" y="280" text-anchor="middle" fill="#111">C</text>
+  <rect x="803.6" y="238.0" width="32.8" height="46.0" fill="white"/>
+  <text font-family="Arial,sans-serif" font-size="40" font-weight="bold" x="820" y="280" text-anchor="middle" fill="#111">O</text>
+  <rect x="638.0" y="438.0" width="82.4" height="46.0" fill="white"/>
+  <text font-family="Arial,sans-serif" font-size="40" font-weight="bold" x="642" y="480" text-anchor="start" fill="#111">CH₃</text>
+  </g>
+</svg>

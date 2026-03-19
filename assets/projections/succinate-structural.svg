@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 1200" width="100%">
+  <g transform="translate(0,220)">
+  <line x1="660.0" y1="90.0" x2="660.0" y2="242.0" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+  <line x1="660.0" y1="290.0" x2="660.0" y2="442.0" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+  <line x1="660.0" y1="490.0" x2="660.0" y2="642.0" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+  <rect x="643.6" y="38.0" width="32.8" height="46.0" fill="white"/>
+  <text font-family="Arial,sans-serif" font-size="40" font-weight="bold" x="647.6" y="80" text-anchor="start" fill="#111">COO⁻</text>
+  <rect x="643.6" y="238.0" width="32.8" height="46.0" fill="white"/>
+  <text font-family="Arial,sans-serif" font-size="40" font-weight="bold" x="647.6" y="280" text-anchor="start" fill="#111">CH₂</text>
+  <rect x="643.6" y="438.0" width="32.8" height="46.0" fill="white"/>
+  <text font-family="Arial,sans-serif" font-size="40" font-weight="bold" x="647.6" y="480" text-anchor="start" fill="#111">CH₂</text>
+  <rect x="643.6" y="638.0" width="32.8" height="46.0" fill="white"/>
+  <text font-family="Arial,sans-serif" font-size="40" font-weight="bold" x="647.6" y="680" text-anchor="start" fill="#111">COO⁻</text>
+  </g>
+</svg>
